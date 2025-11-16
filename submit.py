@@ -316,7 +316,7 @@ def send_email(recipient_email, zip_path):
     return False
     
     # Uncomment and configure for actual email sending:
-    """
+    
     SMTP_SERVER = 'smtp.gmail.com'
     SMTP_PORT = 587
     SENDER_EMAIL = 'niyokwizerajd123x@gmail.com'
@@ -381,7 +381,7 @@ Student {STUDENT_ID}
     except Exception as e:
         print_error(f"Failed to send email: {e}")
         return False
-    """
+
 
 
 def main():
