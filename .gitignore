@@ -1,0 +1,13 @@
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+uploads/
+static_uploads/
+*.log
+venv/
+.env
+*.zip
+evidence/
+env/
+venv/
