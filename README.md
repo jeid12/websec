@@ -2,7 +2,7 @@
 
 ## 📋 Project Overview
 
-**Student ID:** STU2025  
+**Student ID:** 222001967  
 **Lab Type:** File Upload Security Testing  
 **Technology Stack:** Python + Django  
 **Difficulty:** Intermediate
